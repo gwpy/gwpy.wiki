@@ -1,0 +1,1 @@
+<img alt="GWpy logo" src="https://gwpy.github.io/images/gwpy_1200.png" width="50%"/>
