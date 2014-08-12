@@ -66,6 +66,7 @@ They are:
 * [GLUE](https://www.lsc-group.phys.uwm.edu/daswg/projects/glue.html): reading/writing LIGO_LW-format XML, manipulating segment lists, querying the segment database
 * [Kerberos](http://web.mit.edu/kerberos/): the authentication protocol used by the LIGO NDS2 service
 * [NDS2](https://www.lsc-group.phys.uwm.edu/daswg/projects/nds-client.html): downloading LIGO/Virgo data
+
 To install these with MacPorts:
 ```bash
 $ sudo port install py27-ipython py27-numpy py27-scipy py27-matplotlib +latex texlive-latex-extra py27-astropy glue kerberos5 py27-pykerberos nds2-client
