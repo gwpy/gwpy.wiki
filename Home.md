@@ -4,5 +4,5 @@ Welcome to the GWpy wiki! These pages extend the core package documentation avai
 
 ## Setup instructions
 
-* [Basic installation instructions](https://gwpy.github.io/docs/stable/install.html)
-* [Setting up your Mac to do LIGO Detector Characterisation](./macports)
+* [Mac OS installation instructions](./macports)
+* [Generic installation instructions](https://gwpy.github.io/docs/stable/install.html)
