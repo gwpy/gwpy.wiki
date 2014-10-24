@@ -69,7 +69,7 @@ They are:
 
 To install these with MacPorts:
 ```bash
-$ sudo port install py27-ipython py27-numpy py27-scipy py27-matplotlib +latex texlive-latex-extra py27-astropy glue kerberos5 py27-pykerberos nds2-client
+$ sudo port install py27-ipython py27-numpy py27-scipy py27-matplotlib +latex +dvipng texlive-latex-extra py27-astropy glue kerberos5 py27-pykerberos nds2-client
 $ sudo port select --set ipython ipython27
 ```
 The added ``+latex`` indicates we would like to install the ``'latex'`` variant of the ``matplotlib`` port, an optional add-on that is used for rendering text in figures with LaTeX.
