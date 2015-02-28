@@ -1,5 +1,3 @@
-# Submitting new developments for GWpy
-
 This page outlines the recommended development procedure for new developments to the GWpy package. These instructions are largely modelled on [those used for jQuery](//contribute.jquery.org/commits-and-pull-requests/).
 
 In short, the procedures are
