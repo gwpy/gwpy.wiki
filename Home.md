@@ -9,4 +9,4 @@ Welcome to the GWpy wiki! These pages extend the core package documentation avai
 
 ## Developer notes
 
-* [Contributing to GWpy](./pull-requests)
+* [Contributing to GWpy](./Contributing-to-GWpy)
