@@ -42,3 +42,20 @@ Easy to calculate plots:
 * Histogram - numpy has a function to calculate it.
 * Transfer function - the ratio of ASD from input and output channels
 
+### Improved Packaging
+
+**First contact(s):** [@duncanmmacleod](//github.com/duncanmmacleod),
+
+**Difficulty:** Low
+
+**Gravitational-waves knowledge needed:** None
+
+**Programming skills:** Python, Package management
+
+**Description:** While GWpy is easiest installed via [`pip`](//pip.pypa.io/en/latest/), on shared computing systems it is best installed with packages distributed using the native package manager for that OS. Ideally GWpy would have native packages for the following:
+
+- Mac OS X [macports]: this is nearly complete already
+- Debian [apt]: this is completely unstarted
+- Red-Hat [yum]: this is provided by setuptools (`python setup.py bdist_rpm`)
+
+It would be great to have all of these working out of the box, and good documentation for the release procedure to build and publish all of the necessary package files.
