@@ -6,6 +6,9 @@ In short, the procedures are
   - when you find a bug you would like to fix, or have an idea for some new functionality, please [open a new issue on GitHub](//github.com/gwpy/gwpy/issues/new) - this will allow us to discuss the changes before you start development,
 - fork the GWpy repository:
   - always develop on a [fork](//help.github.com/articles/fork-a-repo) of the upstream GWpy repository,
+- OR, update an existing fork:
+  - make sure your fork is linked to the upstream repo: `git remote add upstream https://github.com/gwpy/gwpy.git`
+  - then sync the master branch from the upstream repo to your fork: `git pull --rebase upstream master`
 - create a new branch on your fork:
   - it is recommended to [develop on a branch](//github.com/blog/1377-create-and-delete-branches) made specifically for this development cycle - this leaves the `master` branch of your fork as a landing place for upstream changes from other developments,
 - submit a pull request:
