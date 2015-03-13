@@ -59,3 +59,24 @@ Easy to calculate plots:
 - Red-Hat [yum]: this is provided by setuptools (`python setup.py bdist_rpm`)
 
 It would be great to have all of these working out of the box, and good documentation for the release procedure to build and publish all of the necessary package files.
+
+### Writing data to GWF files
+
+**First contact(s):** [@duncanmmacleod](//github.com/duncanmmacleod)
+
+**Difficulty:** medium
+
+**Gravitational-waves knowledge needed:** None
+
+**Programming skills:** Python, LALFrame
+
+**Description:** GWpy borrows from the Astropy unified input/output system to provide a clean way to read data from frame files, HDF5 files, ASCII files, etc, without needing to know the function call for each one, simply:
+
+```python
+from gwpy.timeseries import TimeSeries
+data = TimeSeries.read('myfile.gwf', mychannel)
+```
+
+for example. GWpy `Array` objects (`TimeSeries`, `Spectrum`) can also be written to HDF, but no current functionality exists to write one or more `Array`s to GWF files.
+
+This project would require writing a multi-array output interface, using either LALFrame or FrameCPP as the backend frame library.
