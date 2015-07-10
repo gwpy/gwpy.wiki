@@ -29,3 +29,18 @@ This page describes the procedure for putting out a new release of GWpy.
 1. attach the new tarball to the github.com release you just created
 
 1. [future] update the macports port to the new release version
+
+1. once the travis-ci.org build has completed successfully, rebuild the documentation
+   ```bash
+   mkdir -p ~/tmp/ && cd ~/tmp
+   git clone https://github.com/gwpy/gwpy --branch vX.Y.Z gwpy-sphinx
+   python setup.py --quiet install --user
+   cd docs && make html
+   ```
+   and upload to gwpy.github.io
+   ```bash
+   git clone https://github.com/gwpy/gwpy.github.io
+   rsync -a ~/tmp/gwpy-sphinx/build/sphinx/html vX.Y
+   git commit -m "docs: updated sphinx to vX.Y.Z"
+   git push
+   ```
