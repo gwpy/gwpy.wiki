@@ -43,7 +43,7 @@ This page describes the procedure for putting out a new release of GWpy.
    cd ~/tmp && cd ~/tmp/
    git clone https://github.com/gwpy/gwpy.github.io
    cd gwpy.github.io/docs
-   rsync -a ~/tmp/gwpy-sphinx/build/sphinx/html vX.Y
+   rsync -a ~/tmp/gwpy-sphinx/build/sphinx/html/ vX.Y/
    git commit -m "docs: updated sphinx to vX.Y.Z"
    git push
    ```
