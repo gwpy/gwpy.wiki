@@ -34,12 +34,15 @@ This page describes the procedure for putting out a new release of GWpy.
    ```bash
    mkdir -p ~/tmp/ && cd ~/tmp
    git clone https://github.com/gwpy/gwpy --branch vX.Y.Z gwpy-sphinx
+   cd gwpy-sphinx
    python setup.py --quiet install --user
    cd docs && make html
    ```
    and upload to gwpy.github.io
    ```bash
+   cd ~/tmp && cd ~/tmp/
    git clone https://github.com/gwpy/gwpy.github.io
+   cd gwpy.github.io/docs
    rsync -a ~/tmp/gwpy-sphinx/build/sphinx/html vX.Y
    git commit -m "docs: updated sphinx to vX.Y.Z"
    git push
